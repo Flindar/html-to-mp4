@@ -26,6 +26,12 @@ Runs in Windows PowerShell 5.1.
 
 `PROMPTS.md` has the four prompts I start a character video with.
 
+If Windows says that running scripts is disabled, start it like this:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File render.ps1 -Page demo.html -Out demo.mp4 -Seconds 3
+```
+
 ## The set
 
 Start here: [character-starter](https://github.com/Flindar/character-starter), a simple viking and a plague doctor, one command to a finished video
