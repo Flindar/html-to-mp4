@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><title>render(t) demo</title>
+<style>body{margin:0;width:1080px;height:1440px;background:#15171c;color:#eceef2;font:600 64px monospace;display:grid;place-items:center;overflow:hidden}#b{width:260px;height:260px;border-radius:40px;background:linear-gradient(100deg,#d94fd0,#ff4a6e)}</style>
+<div id="b"></div><div id="s"></div>
+<script>
+// The page never uses a clock. Everything on it is calculated from t, so every frame is exact.
+window.render = t => { const p = t / 3; b.style.transform = `translateY(${-160 * Math.abs(Math.sin(p * Math.PI * 3))}px) rotate(${p * 360}deg)`; s.textContent = t.toFixed(2) + ' s'; };
+render(0); window.READY = true;
+</script>
